@@ -6,6 +6,18 @@ export const metadata: Metadata = {
   description:
     "Artículos y guías de compra de equipo de montañismo escritas por alpinistas reales: comparativas de crampones, guías para principiantes y análisis de las novedades 2026.",
   alternates: { canonical: "https://montanismo.com/monta/blog" },
+  openGraph: {
+    title: "Blog de Montañismo — Guías y Artículos de Alpinismo 2026",
+    description:
+      "Artículos y guías de compra de equipo de montañismo escritas por alpinistas reales: comparativas de crampones, guías para principiantes.",
+    url: "https://montanismo.com/monta/blog",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Blog de Montañismo 2026 — Guías de Equipo Técnico",
+    description: "Artículos escritos por alpinistas reales sobre equipo técnico de montaña.",
+  },
 };
 
 const posts = [

@@ -4,6 +4,7 @@ import Nav from "./components/Nav";
 import Footer from "./components/Footer";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://montanismo.com"),
   title: {
     default: "Montañismo.com — Equipo de Alpinismo en Español",
     template: "%s | Montañismo.com",

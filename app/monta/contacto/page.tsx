@@ -6,6 +6,13 @@ export const metadata: Metadata = {
   description:
     "Ponte en contacto con el equipo de Montañismo.com: preguntas sobre equipo técnico, propuestas de colaboración o simplemente para hablar de montaña.",
   alternates: { canonical: "https://montanismo.com/monta/contacto" },
+  openGraph: {
+    title: "Contacto — Montañismo.com",
+    description:
+      "Ponte en contacto con el equipo de Montañismo.com: preguntas sobre equipo técnico, propuestas de colaboración o simplemente para hablar de montaña.",
+    url: "https://montanismo.com/monta/contacto",
+    type: "website",
+  },
 };
 
 export default function ContactoPage() {

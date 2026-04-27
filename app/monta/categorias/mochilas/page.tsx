@@ -10,6 +10,18 @@ export const metadata: Metadata = {
     "Análisis del Black Diamond Distance 15: el chaleco de alpinismo rápido y trail running más popular de 2026. Guía para elegir la mochila correcta según tu actividad.",
   keywords: ["mochila montañismo", "chaleco trail running", "Black Diamond Distance 15", "mochila alpinismo ligera 2026"],
   alternates: { canonical: "https://montanismo.com/monta/categorias/mochilas" },
+  openGraph: {
+    title: "Mejores Mochilas y Chalecos de Montañismo 2026 — Black Diamond Distance",
+    description:
+      "Análisis del Black Diamond Distance 15: el chaleco de alpinismo rápido más popular de 2026. Guía para elegir mochila según actividad.",
+    url: "https://montanismo.com/monta/categorias/mochilas",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Mejores Mochilas Montañismo 2026 — Black Diamond Distance 15",
+    description: "Guía completa para elegir mochila o chaleco de alpinismo en 2026.",
+  },
 };
 
 const faqs = [

@@ -6,6 +6,13 @@ export const metadata: Metadata = {
   description:
     "Información completa sobre el programa de afiliados de Montañismo.com: con qué plataformas trabajamos, cómo funcionan las comisiones y cómo afectan (o no) a nuestras reseñas.",
   alternates: { canonical: "https://montanismo.com/monta/disclaimer-afiliados" },
+  openGraph: {
+    title: "Aviso de Afiliados — Montañismo.com",
+    description:
+      "Información completa sobre el programa de afiliados de Montañismo.com y cómo afectan (o no) a nuestras reseñas.",
+    url: "https://montanismo.com/monta/disclaimer-afiliados",
+    type: "website",
+  },
 };
 
 export default function DisclaimerPage() {

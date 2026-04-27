@@ -10,6 +10,18 @@ export const metadata: Metadata = {
     "Análisis de los mejores piolets de alpinismo 2026: Black Diamond Raven y Raven Pro. Guía para elegir la longitud correcta y cuándo necesitas un piolet técnico.",
   keywords: ["mejores piolets 2026", "piolet alpinismo", "Black Diamond Raven Pro", "piolet montaña"],
   alternates: { canonical: "https://montanismo.com/monta/categorias/piolets" },
+  openGraph: {
+    title: "Mejores Piolets de Montañismo 2026 — Black Diamond Raven y Raven Pro",
+    description:
+      "Análisis de los mejores piolets de alpinismo 2026: Black Diamond Raven y Raven Pro. Guía para elegir la longitud correcta.",
+    url: "https://montanismo.com/monta/categorias/piolets",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Mejores Piolets 2026 — Black Diamond Raven y Raven Pro",
+    description: "Guía completa para elegir piolet de alpinismo en 2026.",
+  },
 };
 
 const faqs = [

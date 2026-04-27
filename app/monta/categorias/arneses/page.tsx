@@ -10,6 +10,18 @@ export const metadata: Metadata = {
     "Análisis de los mejores arneses de escalada y alpinismo 2026: Black Diamond Solution Guide y Zone. Comparativa de peso, comodidad y precio.",
   keywords: ["arneses escalada", "arneses alpinismo", "Black Diamond Solution", "arnés montaña 2026"],
   alternates: { canonical: "https://montanismo.com/monta/categorias/arneses" },
+  openGraph: {
+    title: "Mejores Arneses de Escalada y Alpinismo 2026 — Guía Completa",
+    description:
+      "Análisis de los mejores arneses de escalada y alpinismo 2026: Black Diamond Solution Guide y Zone. Comparativa de peso, comodidad y precio.",
+    url: "https://montanismo.com/monta/categorias/arneses",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Mejores Arneses Alpinismo 2026 — Black Diamond Solution Guide vs Zone",
+    description: "Comparativa completa de arneses técnicos de alpinismo para 2026.",
+  },
 };
 
 const faqs = [

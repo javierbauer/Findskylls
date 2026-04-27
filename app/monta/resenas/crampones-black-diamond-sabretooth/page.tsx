@@ -14,6 +14,20 @@ export const metadata: Metadata = {
     "Sabretooth Pro opinión",
   ],
   alternates: { canonical: "https://montanismo.com/monta/resenas/crampones-black-diamond-sabretooth" },
+  openGraph: {
+    title: "Black Diamond Sabretooth Pro Crampons — Reseña Completa 2026",
+    description:
+      "Reseña en profundidad de los crampones Black Diamond Sabretooth Pro 2026: probados en Gavarnie, Barre des Écrins y hielo compacto en -15°C.",
+    url: "https://montanismo.com/monta/resenas/crampones-black-diamond-sabretooth",
+    type: "article",
+    publishedTime: "2026-02-20",
+    authors: ["Equipo Montañismo.com"],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Reseña Black Diamond Sabretooth Pro 2026 — Probados en Gavarnie",
+    description: "12 puntas de rendimiento comprobado: reseña completa tras una temporada en los Alpes.",
+  },
 };
 
 const schema = {

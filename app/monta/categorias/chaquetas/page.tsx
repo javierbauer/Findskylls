@@ -10,6 +10,18 @@ export const metadata: Metadata = {
     "Análisis de las mejores chaquetas técnicas de montañismo 2026: Patagonia M10 Storm, Nano Puff, Mountain Hardwear High Exposure GTX y Premonition UL. Comparativa real.",
   keywords: ["chaqueta montañismo", "chaqueta alpinismo Gore-Tex", "Patagonia M10", "Mountain Hardwear chaqueta", "hardshell montaña 2026"],
   alternates: { canonical: "https://montanismo.com/monta/categorias/chaquetas" },
+  openGraph: {
+    title: "Mejores Chaquetas de Montañismo 2026 — Gore-Tex Patagonia y Mountain Hardwear",
+    description:
+      "Análisis de las mejores chaquetas técnicas de montañismo 2026: Patagonia M10 Storm, Nano Puff, Mountain Hardwear High Exposure GTX.",
+    url: "https://montanismo.com/monta/categorias/chaquetas",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Mejores Chaquetas Montañismo 2026 — Patagonia y Mountain Hardwear",
+    description: "Hardshell vs softshell: guía completa de chaquetas técnicas de alpinismo 2026.",
+  },
 };
 
 const faqs = [

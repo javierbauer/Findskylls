@@ -6,6 +6,12 @@ export const metadata: Metadata = {
   description:
     "Política de privacidad de Montañismo.com: qué datos recopilamos, cómo los usamos y tus derechos según el RGPD.",
   alternates: { canonical: "https://montanismo.com/monta/politica-privacidad" },
+  openGraph: {
+    title: "Política de Privacidad — Montañismo.com",
+    description: "Política de privacidad de Montañismo.com: qué datos recopilamos, cómo los usamos y tus derechos según el RGPD.",
+    url: "https://montanismo.com/monta/politica-privacidad",
+    type: "website",
+  },
 };
 
 export default function PoliticaPrivacidadPage() {

@@ -10,6 +10,18 @@ export const metadata: Metadata = {
     "Análisis completo de los mejores crampones de montañismo y alpinismo de 2026: Black Diamond Sabretooth Pro, Contact Strap, Snaggletooth Pro. Guía para elegir bien.",
   keywords: ["mejores crampones 2026", "crampones alpinismo", "crampones montaña", "Black Diamond crampones", "crampones hielo"],
   alternates: { canonical: "https://montanismo.com/monta/categorias/crampones" },
+  openGraph: {
+    title: "Mejores Crampones 2026 — Comparativa y Guía de Compra",
+    description:
+      "Análisis completo de los mejores crampones de montañismo y alpinismo de 2026: Black Diamond Sabretooth Pro, Contact Strap, Snaggletooth Pro.",
+    url: "https://montanismo.com/monta/categorias/crampones",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Mejores Crampones 2026 — Comparativa y Guía de Compra",
+    description: "Black Diamond Sabretooth Pro, Contact Strap, Snaggletooth Pro — probados en alta montaña.",
+  },
 };
 
 const faqs = [

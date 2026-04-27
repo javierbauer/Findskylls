@@ -6,6 +6,18 @@ export const metadata: Metadata = {
   description:
     "El equipo de Montañismo.com: escaladores y alpinistas reales que analizan equipo técnico con rigor y transparencia. Conoce nuestra metodología y nuestros principios editoriales.",
   alternates: { canonical: "https://montanismo.com/monta/about" },
+  openGraph: {
+    title: "Sobre Nosotros — Quiénes Somos y Cómo Trabajamos",
+    description:
+      "El equipo de Montañismo.com: escaladores y alpinistas reales que analizan equipo técnico con rigor y transparencia.",
+    url: "https://montanismo.com/monta/about",
+    type: "website",
+  },
+  twitter: {
+    card: "summary",
+    title: "Sobre Montañismo.com",
+    description: "Alpinistas reales, reseñas honestas.",
+  },
 };
 
 export default function AboutPage() {

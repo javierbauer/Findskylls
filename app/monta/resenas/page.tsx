@@ -6,6 +6,18 @@ export const metadata: Metadata = {
   description:
     "Reseñas en profundidad de equipo técnico de montañismo probado en alta montaña: arneses Black Diamond, crampones, piolets y chaquetas Patagonia.",
   alternates: { canonical: "https://montanismo.com/monta/resenas" },
+  openGraph: {
+    title: "Reseñas de Equipo de Montañismo 2026 — Análisis Completos",
+    description:
+      "Reseñas en profundidad de equipo técnico de montañismo probado en alta montaña: arneses Black Diamond, crampones, piolets y chaquetas Patagonia.",
+    url: "https://montanismo.com/monta/resenas",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Reseñas Equipo Montañismo 2026 — Análisis Reales",
+    description: "Probados en alta montaña: las reseñas más honestas de equipo técnico en español.",
+  },
 };
 
 const reviews = [

@@ -16,7 +16,20 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://montanismo.com/monta/blog/guia-equipo-principiantes" },
   openGraph: {
     title: "Guía de Equipo de Montañismo para Principiantes 2026",
+    description:
+      "Todo lo que necesita saber un principiante: qué es imprescindible, qué puede esperar, cómo elegir arnés, crampones y chaqueta sin gastar de más.",
+    url: "https://montanismo.com/monta/blog/guia-equipo-principiantes",
     type: "article",
+    publishedTime: "2026-03-10",
+    modifiedTime: "2026-04-15",
+    authors: ["Equipo Montañismo.com"],
+    section: "Guías",
+    tags: ["principiantes", "equipo montañismo", "alpinismo", "guía compra"],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Guía Equipo Montañismo Principiantes 2026 — Qué Comprar y Qué No",
+    description: "La guía honesta para quien empieza en el alpinismo: ahorra dinero sin comprometer seguridad.",
   },
 };
 

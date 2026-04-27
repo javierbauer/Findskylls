@@ -14,6 +14,20 @@ export const metadata: Metadata = {
     "Solution Guide harness análisis",
   ],
   alternates: { canonical: "https://montanismo.com/monta/resenas/arneses-black-diamond-solution" },
+  openGraph: {
+    title: "Black Diamond Solution Guide Harness — Reseña Completa 2026",
+    description:
+      "Reseña en profundidad del arnés Black Diamond Solution Guide 2026: probado en 3 temporadas de escalada y alpinismo. Pros, contras, especificaciones.",
+    url: "https://montanismo.com/monta/resenas/arneses-black-diamond-solution",
+    type: "article",
+    publishedTime: "2026-03-15",
+    authors: ["Equipo Montañismo.com"],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Reseña Black Diamond Solution Guide 2026",
+    description: "Probado en 3 temporadas: todo lo que necesitas saber antes de comprar.",
+  },
 };
 
 const schema = {

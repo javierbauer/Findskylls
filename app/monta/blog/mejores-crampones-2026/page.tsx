@@ -17,7 +17,18 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Los 7 Mejores Crampones de 2026 — Guía Completa",
     description: "Tres semanas probando crampones en el Oberland Bernés. La comparativa más honesta en español.",
+    url: "https://montanismo.com/monta/blog/mejores-crampones-2026",
     type: "article",
+    publishedTime: "2026-02-15",
+    modifiedTime: "2026-04-10",
+    authors: ["Equipo Montañismo.com"],
+    section: "Crampones",
+    tags: ["crampones", "alpinismo", "Black Diamond", "equipo montaña"],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Los 7 Mejores Crampones 2026 — Probados en el Oberland Bernés",
+    description: "La comparativa más honesta de crampones en español: 3 semanas sobre la nieve.",
   },
 };
 

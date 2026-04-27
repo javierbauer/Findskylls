@@ -14,6 +14,20 @@ export const metadata: Metadata = {
     "Patagonia M10 opinión análisis",
   ],
   alternates: { canonical: "https://montanismo.com/monta/resenas/chaquetas-patagonia-m10" },
+  openGraph: {
+    title: "Patagonia M10 Storm Jacket — Reseña Completa 2026",
+    description:
+      "Reseña en profundidad de la chaqueta hardshell Patagonia M10 Storm 2026: probada en el Bishorn a -22°C. Gore-Tex Pro 3L real vs. marketing.",
+    url: "https://montanismo.com/monta/resenas/chaquetas-patagonia-m10",
+    type: "article",
+    publishedTime: "2026-01-30",
+    authors: ["Equipo Montañismo.com"],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Reseña Patagonia M10 Storm 2026 — Probada en el Bishorn",
+    description: "Gore-Tex Pro 3L a -22°C: la reseña más honesta de la M10 que encontrarás.",
+  },
 };
 
 const schema = {
