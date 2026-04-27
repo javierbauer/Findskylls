@@ -1,0 +1,64 @@
+/* montañismo.com — scoped design tokens and utilities */
+
+/* Grain texture overlay for hero sections */
+.monta-grain::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='400'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='400' height='400' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");
+  pointer-events: none;
+  z-index: 1;
+  border-radius: inherit;
+}
+
+/* Hero mountain gradient */
+.monta-hero-bg {
+  background:
+    radial-gradient(ellipse 100% 60% at 50% 100%, oklch(18% 0.02 60 / 0.9) 0%, transparent 70%),
+    radial-gradient(ellipse 60% 40% at 20% 90%, oklch(15% 0.03 140 / 0.5) 0%, transparent 60%),
+    linear-gradient(170deg, oklch(8% 0.01 60) 0%, oklch(10% 0.015 60) 100%);
+}
+
+/* Card hover lift */
+.monta-card-hover {
+  transition: transform 200ms ease, box-shadow 200ms ease, border-color 200ms ease;
+}
+.monta-card-hover:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 20px 40px oklch(0% 0 0 / 0.5);
+}
+
+/* Rating star gradient */
+.monta-star-fill {
+  color: oklch(75% 0.15 60);
+}
+
+/* Animated underline for links */
+.monta-link {
+  background-image: linear-gradient(oklch(65% 0.18 50), oklch(65% 0.18 50));
+  background-size: 0% 1px;
+  background-repeat: no-repeat;
+  background-position: left bottom;
+  transition: background-size 250ms ease;
+}
+.monta-link:hover {
+  background-size: 100% 1px;
+}
+
+/* Respect user motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  .monta-card-hover {
+    transition: none !important;
+  }
+  .monta-link {
+    transition: none !important;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
